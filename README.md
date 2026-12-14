@@ -16,6 +16,7 @@ I build AI that works inside real clinical workflows: medical imaging models, LL
 | Project | What it shows |
 |---|---|
 | [**MediCare Plus Assistant**](https://github.com/Muhammad-Hussain-ML/medicare-plus-assistant) | RAG hospital assistant (FastAPI + Gemini + Qdrant) with medical-advice guardrails and OTP-verified booking · [live demo](https://muhammad-hussain-ml.github.io/chatbot-UI) |
+| [**Multi-Source RAG Router**](https://github.com/Muhammad-Hussain-ML/multi-source-rag-router) | LLM intent classifier that routes questions to a RAG knowledge base, a live API, or both concurrently, with source citations and tests |
 | *Coming soon* | Open-source medical imaging pipeline: DICOM server + fine-tuned VLM on public chest X-ray data |
 
 Most of my professional work is under hospital confidentiality, so the projects here are independent builds on public or synthetic data.
